@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "main.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/students",
+      "dest": "main.py"
+    },
+    {
+      "src": "/api/latency",
+      "dest": "main.py"
+    },
+    {
+      "src": "/api/upload",
+      "dest": "main.py"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "main.py"
+    }
+  ]
+}
